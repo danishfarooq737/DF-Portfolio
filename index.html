@@ -33,7 +33,7 @@
 <!-- HERO -->
 <header id="top" class="hero">
   <div class="hero-copy">
-    <p class="eyebrow">Full Stack MERN Devloper </p>
+    <p class="eyebrow">Full-Stack MERN Developer</p>
     <h1>
       <span class="line"><span>Hi, I'm <em class="accent">Danish Farooq</em>.</span></span>
       <span class="line"><span>I build full-stack products</span></span>
@@ -72,12 +72,12 @@
   <div class="section-head reveal">
     <div>
       <p class="section-eyebrow">Selected Work</p>
-      <h2 class="section-title">Thirteen builds, front door to database</h2>
+      <h2 class="section-title">Twelve verified builds, front door to database</h2>
     </div>
-    <p class="section-sub">A curated showcase of 13 full-stack and web applications — featuring real-time systems, production e-commerce, AI automation, and interactive tools.</p>
+    <p class="section-sub">A curated showcase of 12 production-ready full-stack and web applications with verified live demos and GitHub source repositories.</p>
   </div>
 
-  <!-- Auto-scrolling category ticker -->
+  <!-- Auto-scrolling category ticker (Liquid Glass Marquee Pill Ticker) -->
   <div class="cat-marquee reveal" aria-hidden="true">
     <div class="cat-track">
       <span class="cat-pill">Full-Stack MERN</span>
@@ -85,10 +85,8 @@
       <span class="cat-pill">Node.js</span>
       <span class="cat-pill">Express</span>
       <span class="cat-pill">MongoDB</span>
-      <span class="cat-pill">AI &amp; Automation</span>
-      <span class="cat-pill">E-commerce</span>
-      <span class="cat-pill">Stripe Payments</span>
       <span class="cat-pill">WebSockets &amp; Real-Time</span>
+      <span class="cat-pill">E-Commerce &amp; Stripe</span>
       <span class="cat-pill">REST APIs</span>
       <span class="cat-pill">Social Apps</span>
       <span class="cat-pill">Production Deployment</span>
@@ -98,67 +96,77 @@
       <span class="cat-pill">Node.js</span>
       <span class="cat-pill">Express</span>
       <span class="cat-pill">MongoDB</span>
-      <span class="cat-pill">AI &amp; Automation</span>
-      <span class="cat-pill">E-commerce</span>
-      <span class="cat-pill">Stripe Payments</span>
       <span class="cat-pill">WebSockets &amp; Real-Time</span>
+      <span class="cat-pill">E-Commerce &amp; Stripe</span>
       <span class="cat-pill">REST APIs</span>
       <span class="cat-pill">Social Apps</span>
       <span class="cat-pill">Production Deployment</span>
     </div>
   </div>
 
-  <!-- Recruiter Filter Tabs -->
-  <div class="project-filters reveal" role="tablist" aria-label="Filter projects">
-    <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (13)</button>
-    <button class="filter-btn" data-filter="mern" role="tab" aria-selected="false">Full-Stack MERN (11)</button>
-    <button class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">E-Commerce &amp; Booking (4)</button>
-    <button class="filter-btn" data-filter="ai-realtime" role="tab" aria-selected="false">AI &amp; Real-Time (3)</button>
-    <button class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Front-End &amp; Tools (2)</button>
+  <!-- Marquee Controls & Recruiter Filter Tabs -->
+  <div class="marquee-controls-bar reveal">
+    <div class="project-filters" role="tablist" aria-label="Filter projects">
+      <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (12)</button>
+      <button class="filter-btn" data-filter="mern" role="tab" aria-selected="false">Full-Stack MERN (10)</button>
+      <button class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">E-Commerce &amp; Booking (4)</button>
+      <button class="filter-btn" data-filter="ai-realtime" role="tab" aria-selected="false">Real-Time &amp; Social (2)</button>
+      <button class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Front-End &amp; Tools (2)</button>
+    </div>
+    <div class="marquee-action-btns">
+      <button class="marquee-btn" id="marqueeTogglePlay" aria-label="Pause marquee animation" title="Pause / Play Marquee">
+        <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+        <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        <span class="btn-text">Pause stream</span>
+      </button>
+      <button class="marquee-btn" id="marqueeViewToggle" aria-label="Switch between marquee stream and stationary grid view" title="Switch to Grid View">
+        <svg class="icon-grid" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+        <svg class="icon-stream" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <span class="btn-text">Grid view</span>
+      </button>
+    </div>
   </div>
 
-  <!-- Featured project -->
-  <article class="featured-project reveal" data-category="mern ai-realtime">
-    <div class="featured-media" style="background: linear-gradient(155deg,#1a2b24,#101713);">
-      <svg width="34%" height="34%" viewBox="0 0 24 24" fill="none" stroke="#6fae90" stroke-width="1.4">
-        <circle cx="12" cy="12" r="9"/>
-        <circle cx="12" cy="12" r="4.4"/>
-        <path d="M12 3v3.4M12 17.6V21M3 12h3.4M17.6 12H21" stroke="#d9a441" stroke-width="1.6"/>
-      </svg>
-    </div>
-    <div class="featured-body">
-      <span class="tag-featured">★ Flagship build</span>
-      <h3>DF CollabVerse</h3>
-      <p>
-        A real-time collaboration workspace where teams share rooms, sync updates
-        live, and work together without refreshing the page. Built as the most
-        ambitious project in the DF suite — the one that pulls every layer of the
-        MERN stack together at once, from live sockets to persisted state.
-      </p>
-      <div class="tech-row">
-        <span class="tech-pill">React</span>
-        <span class="tech-pill">Node.js</span>
-        <span class="tech-pill">Express</span>
-        <span class="tech-pill">MongoDB</span>
-        <span class="tech-pill">Socket.io</span>
-        <span class="tech-pill">JWT Auth</span>
+  <!-- Dual-Track Infinite Marquee Animation Viewport -->
+  <div class="projects-marquee-viewport" id="projectsMarqueeViewport" aria-label="Continuous scrolling showcase of verified projects">
+    <!-- Row 1: Leftward continuous glide -->
+    <div class="marquee-row marquee-row-left">
+      <div class="marquee-group">
+    <article class="project-card" data-category="mern ai-realtime">
+      <div class="card-media" style="background: linear-gradient(155deg,#1a2b24,#101713);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6fae90" stroke-width="1.4">
+            <circle cx="12" cy="12" r="9"/>
+            <circle cx="12" cy="4.4" r="2.2"/>
+            <circle cx="12" cy="19.6" r="2.2"/>
+            <path d="M12 6.6v10.8M7 12h10"/>
+          </svg>
+        </div>
       </div>
-      <div class="featured-links">
-        <a href="https://df-collabverse-app.onrender.com/" target="_blank" rel="noopener" class="project-link">
-          Live demo
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
-        </a>
-        <a href="https://github.com/danishfarooq737/DF-Collabverse-APP" target="_blank" rel="noopener" class="project-link link-github">
-          GitHub code
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-        </a>
+      <div class="card-body">
+        <span class="tag-featured">★ Flagship build</span>
+        <h3>DF CollabVerse</h3>
+        <p>A real-time collaboration workspace where teams share rooms, sync updates live, and work together without refreshing the page. Full MERN stack with WebSockets and JWT authentication.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Socket.io</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-collabverse-app.onrender.com/" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Collabverse-APP" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
       </div>
-    </div>
-  </article>
-
-  <!-- Project grid -->
-  <div class="projects-grid reveal-group">
-    <article class="project-card reveal" data-category="mern">
+    </article>
+    <article class="project-card" data-category="mern">
       <div class="card-media" style="background: linear-gradient(160deg,#241f13,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -189,8 +197,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="mern ecommerce">
+    <article class="project-card" data-category="mern ecommerce">
       <div class="card-media" style="background: linear-gradient(160deg,#2b1d14,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -222,8 +229,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="mern">
+    <article class="project-card" data-category="mern">
       <div class="card-media" style="background: linear-gradient(160deg,#1e1b2e,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -254,8 +260,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="mern">
+    <article class="project-card" data-category="mern">
       <div class="card-media" style="background: linear-gradient(160deg,#132419,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -285,8 +290,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="mern ecommerce">
+    <article class="project-card" data-category="mern ecommerce">
       <div class="card-media" style="background: linear-gradient(160deg,#131e24,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -316,8 +320,203 @@
         </div>
       </div>
     </article>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+    <article class="project-card" aria-hidden="true" data-category="mern ai-realtime">
+      <div class="card-media" style="background: linear-gradient(155deg,#1a2b24,#101713);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6fae90" stroke-width="1.4">
+            <circle cx="12" cy="12" r="9"/>
+            <circle cx="12" cy="4.4" r="2.2"/>
+            <circle cx="12" cy="19.6" r="2.2"/>
+            <path d="M12 6.6v10.8M7 12h10"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <span class="tag-featured">★ Flagship build</span>
+        <h3>DF CollabVerse</h3>
+        <p>A real-time collaboration workspace where teams share rooms, sync updates live, and work together without refreshing the page. Full MERN stack with WebSockets and JWT authentication.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Socket.io</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-collabverse-app.onrender.com/" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Collabverse-APP" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="mern">
+      <div class="card-media" style="background: linear-gradient(160deg,#241f13,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="1.4">
+            <rect x="3" y="4" width="18" height="16" rx="2"/>
+            <path d="M9 4v16M15 4v16M5.5 8h1.8M5.5 11h1.8M11.5 8h1.8M17.5 8h1.8M17.5 11h1.8"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Management Tool</h3>
+        <p>A Trello-style project management tool where teams create projects, organize work across a drag-and-drop Kanban board, and discuss tasks through threaded comments.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Vite</span>
+          <span class="tech-pill">Tailwind CSS</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-management-tool.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Management-Tool-" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="mern ecommerce">
+      <div class="card-media" style="background: linear-gradient(160deg,#2b1d14,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#f28b44" stroke-width="1.4">
+            <path d="M12 4v2"/>
+            <path d="M4 14h16a8 8 0 0 0-16 0Z"/>
+            <path d="M2 18h20"/>
+            <circle cx="12" cy="4" r="1"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Foodz</h3>
+        <p>A full-featured online food ordering website where customers browse restaurant menus, manage cart items, and pay with Stripe — backed by a full admin order dashboard.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Stripe</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-foodz.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Foodz" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="mern">
+      <div class="card-media" style="background: linear-gradient(160deg,#1e1b2e,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.4">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/>
+            <path d="M8 7h8M8 11h8M8 15h5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Blogs</h3>
+        <p>A modern blogging platform featuring Markdown article authoring, category filtering, reading time calculation, user discussions, and an administrative management panel.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Vite</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-blogs.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Blogs" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="mern">
+      <div class="card-media" style="background: linear-gradient(160deg,#132419,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6fae90" stroke-width="1.4">
+            <path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5v-13Z"/>
+            <path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5v-13Z"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Library System</h3>
+        <p>A personal library system for cataloging and searching books, tracking borrowing history, and sending automatic email reminders before a book falls overdue.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-library-system.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Library-System" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="mern ecommerce">
+      <div class="card-media" style="background: linear-gradient(160deg,#131e24,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#61a8d9" stroke-width="1.4">
+            <path d="M22 2 11 13"/>
+            <path d="M22 2 15 22l-4-9-9-4 20-7Z"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Travel Booking System</h3>
+        <p>A travel booking platform for searching trips, booking seats with passenger details, and paying securely through Stripe — with dashboards for both users and admins.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Stripe</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-travel-booking-system.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Travel-Booking-System" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+      </div>
+    </div>
 
-    <article class="project-card reveal" data-category="mern ecommerce">
+    <!-- Row 2: Rightward continuous glide -->
+    <div class="marquee-row marquee-row-right">
+      <div class="marquee-group">
+    <article class="project-card" data-category="mern ecommerce">
       <div class="card-media" style="background: linear-gradient(160deg,#1f2413,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -347,8 +546,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="mern ecommerce">
+    <article class="project-card" data-category="mern ecommerce">
       <div class="card-media" style="background: linear-gradient(160deg,#241318,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -379,40 +577,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="mern ai-realtime">
-      <div class="card-media" style="background: linear-gradient(160deg,#2a1324,#141d18);">
-        <div class="browser-chrome"><span></span><span></span><span></span></div>
-        <div class="glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="1.4">
-            <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3Z"/>
-            <path d="M5 3v4M3 5h4M19 17v4M17 19h4"/>
-          </svg>
-        </div>
-      </div>
-      <div class="card-body">
-        <h3>ViralPost (AI Content Scheduler)</h3>
-        <p>An intelligent media automation tool that converts long video links into short viral clips via Vizard.ai, writes platform-optimized captions with AI, and schedules cross-platform posting.</p>
-        <div class="tech-row">
-          <span class="tech-pill">React</span>
-          <span class="tech-pill">Node.js</span>
-          <span class="tech-pill">Express</span>
-          <span class="tech-pill">MongoDB</span>
-          <span class="tech-pill">Claude AI</span>
-          <span class="tech-pill">Vizard.ai</span>
-        </div>
-        <div class="card-links">
-          <span class="project-link link-unavailable" title="Deployment in progress">Live Demo Unavailable
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
-          </span>
-          <a href="https://github.com/danishfarooq737/AI-Content-Poster-APP" target="_blank" rel="noopener" class="project-link link-github">GitHub code
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-          </a>
-        </div>
-      </div>
-    </article>
-
-    <article class="project-card reveal" data-category="mern ai-realtime">
+    <article class="project-card" data-category="mern ai-realtime">
       <div class="card-media" style="background: linear-gradient(160deg,#131e24,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -444,8 +609,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="mern">
+    <article class="project-card" data-category="mern">
       <div class="card-media" style="background: linear-gradient(160deg,#241318,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -475,8 +639,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="frontend">
+    <article class="project-card" data-category="frontend">
       <div class="card-media" style="background: linear-gradient(160deg,#241a13,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -488,7 +651,7 @@
       </div>
       <div class="card-body">
         <h3>Personal Portfolio</h3>
-        <p>This site — a hand-built, animated single-page portfolio with an editorial dark theme, scroll reveals, and a signature hero visual. No framework, no build step.</p>
+        <p>This site — a hand-crafted single-page portfolio engineered with Liquid Glass aesthetics, infinite marquee tracks, and responsive ambient gradients. No build step.</p>
         <div class="tech-row">
           <span class="tech-pill">HTML5</span>
           <span class="tech-pill">CSS3</span>
@@ -504,8 +667,7 @@
         </div>
       </div>
     </article>
-
-    <article class="project-card reveal" data-category="frontend">
+    <article class="project-card" data-category="frontend">
       <div class="card-media" style="background: linear-gradient(160deg,#132419,#141d18);">
         <div class="browser-chrome"><span></span><span></span><span></span></div>
         <div class="glyph">
@@ -534,7 +696,562 @@
         </div>
       </div>
     </article>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+    <article class="project-card" aria-hidden="true" data-category="mern ecommerce">
+      <div class="card-media" style="background: linear-gradient(160deg,#1f2413,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#c7d941" stroke-width="1.4">
+            <path d="M6 8h12l-1 12H7L6 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF E-Commerce Store</h3>
+        <p>A full storefront with a product catalog, cart, and Stripe checkout, plus email/password and Google sign-in and full order history — a complete shopping flow front to back.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Stripe</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-store-website.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Store-Website" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="mern ecommerce">
+      <div class="card-media" style="background: linear-gradient(160deg,#241318,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d97e8d" stroke-width="1.4">
+            <rect x="3" y="7" width="18" height="13" rx="2"/>
+            <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            <path d="M3 12h18"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Freelancer Marketplace</h3>
+        <p>A three-role freelancer marketplace where clients post projects and hire, freelancers build profiles and submit proposals, and admins keep the whole platform running.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Redux Toolkit</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-maketplace.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Maketplace" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="mern ai-realtime">
+      <div class="card-media" style="background: linear-gradient(160deg,#131e24,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#61a8d9" stroke-width="1.4">
+            <circle cx="8" cy="9" r="2.6"/>
+            <circle cx="17" cy="7" r="2"/>
+            <circle cx="16" cy="17" r="2.4"/>
+            <path d="M9.8 10.6 15 15.6M10.2 8l4.9-1"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Social Network</h3>
+        <p>A social platform with user profiles, posts, likes and comments, and a follow system — the core interaction loop of a social app, built from scratch.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://social-network-frontend-5eu0.onrender.com/" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/Social-Network" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="mern">
+      <div class="card-media" style="background: linear-gradient(160deg,#241318,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d97e8d" stroke-width="1.4">
+            <path d="M9 18V6l10-2v12"/>
+            <circle cx="6.5" cy="18" r="2.5"/>
+            <circle cx="16.5" cy="16" r="2.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Music Player</h3>
+        <p>A browser-based music player with playlists, play/pause/seek controls, and track search — built on the HTML5 Audio API with a React interface on top.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-musicplayer.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/MusicPlayer" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="frontend">
+      <div class="card-media" style="background: linear-gradient(160deg,#241a13,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="1.4">
+            <rect x="4" y="4" width="16" height="16" rx="2"/>
+            <path d="M8 9h8M8 13h8M8 17h5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>Personal Portfolio</h3>
+        <p>This site — a hand-crafted single-page portfolio engineered with Liquid Glass aesthetics, infinite marquee tracks, and responsive ambient gradients. No build step.</p>
+        <div class="tech-row">
+          <span class="tech-pill">HTML5</span>
+          <span class="tech-pill">CSS3</span>
+          <span class="tech-pill">JavaScript</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-portfolio.onrender.com" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Portfolio" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" aria-hidden="true" data-category="frontend">
+      <div class="card-media" style="background: linear-gradient(160deg,#132419,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6fae90" stroke-width="1.4">
+            <rect x="4" y="4" width="16" height="16" rx="3"/>
+            <path d="M8 12.5l2.3 2.3L16 9.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>To-Do List App</h3>
+        <p>A task manager with add, edit, complete, and delete flows, persisted with the browser's localStorage so your list survives a refresh.</p>
+        <div class="tech-row">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">localStorage</span>
+        </div>
+        <div class="card-links">
+          <a href="https://danishfarooq737.github.io/todolist/" target="_blank" rel="noopener" class="project-link" tabindex="-1">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/todolist" target="_blank" rel="noopener" class="project-link link-github" tabindex="-1">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+      </div>
+    </div>
+  </div>
 
+  <!-- Stationary Grid View (Accessible fallback & recruiter toggle) -->
+  <div class="projects-grid reveal-group" id="projectsGridView" hidden style="display: none;" aria-label="Stationary grid of verified projects">
+    <article class="project-card" data-category="mern ai-realtime">
+      <div class="card-media" style="background: linear-gradient(155deg,#1a2b24,#101713);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6fae90" stroke-width="1.4">
+            <circle cx="12" cy="12" r="9"/>
+            <circle cx="12" cy="4.4" r="2.2"/>
+            <circle cx="12" cy="19.6" r="2.2"/>
+            <path d="M12 6.6v10.8M7 12h10"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <span class="tag-featured">★ Flagship build</span>
+        <h3>DF CollabVerse</h3>
+        <p>A real-time collaboration workspace where teams share rooms, sync updates live, and work together without refreshing the page. Full MERN stack with WebSockets and JWT authentication.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Socket.io</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-collabverse-app.onrender.com/" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Collabverse-APP" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern">
+      <div class="card-media" style="background: linear-gradient(160deg,#241f13,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="1.4">
+            <rect x="3" y="4" width="18" height="16" rx="2"/>
+            <path d="M9 4v16M15 4v16M5.5 8h1.8M5.5 11h1.8M11.5 8h1.8M17.5 8h1.8M17.5 11h1.8"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Management Tool</h3>
+        <p>A Trello-style project management tool where teams create projects, organize work across a drag-and-drop Kanban board, and discuss tasks through threaded comments.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Vite</span>
+          <span class="tech-pill">Tailwind CSS</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-management-tool.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Management-Tool-" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern ecommerce">
+      <div class="card-media" style="background: linear-gradient(160deg,#2b1d14,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#f28b44" stroke-width="1.4">
+            <path d="M12 4v2"/>
+            <path d="M4 14h16a8 8 0 0 0-16 0Z"/>
+            <path d="M2 18h20"/>
+            <circle cx="12" cy="4" r="1"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Foodz</h3>
+        <p>A full-featured online food ordering website where customers browse restaurant menus, manage cart items, and pay with Stripe — backed by a full admin order dashboard.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Stripe</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-foodz.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Foodz" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern">
+      <div class="card-media" style="background: linear-gradient(160deg,#1e1b2e,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.4">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/>
+            <path d="M8 7h8M8 11h8M8 15h5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Blogs</h3>
+        <p>A modern blogging platform featuring Markdown article authoring, category filtering, reading time calculation, user discussions, and an administrative management panel.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Vite</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-blogs.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Blogs" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern">
+      <div class="card-media" style="background: linear-gradient(160deg,#132419,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6fae90" stroke-width="1.4">
+            <path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5v-13Z"/>
+            <path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5v-13Z"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Library System</h3>
+        <p>A personal library system for cataloging and searching books, tracking borrowing history, and sending automatic email reminders before a book falls overdue.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-library-system.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Library-System" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern ecommerce">
+      <div class="card-media" style="background: linear-gradient(160deg,#131e24,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#61a8d9" stroke-width="1.4">
+            <path d="M22 2 11 13"/>
+            <path d="M22 2 15 22l-4-9-9-4 20-7Z"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Travel Booking System</h3>
+        <p>A travel booking platform for searching trips, booking seats with passenger details, and paying securely through Stripe — with dashboards for both users and admins.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Stripe</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-travel-booking-system.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Travel-Booking-System" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern ecommerce">
+      <div class="card-media" style="background: linear-gradient(160deg,#1f2413,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#c7d941" stroke-width="1.4">
+            <path d="M6 8h12l-1 12H7L6 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF E-Commerce Store</h3>
+        <p>A full storefront with a product catalog, cart, and Stripe checkout, plus email/password and Google sign-in and full order history — a complete shopping flow front to back.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Stripe</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-store-website.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Store-Website" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern ecommerce">
+      <div class="card-media" style="background: linear-gradient(160deg,#241318,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d97e8d" stroke-width="1.4">
+            <rect x="3" y="7" width="18" height="13" rx="2"/>
+            <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            <path d="M3 12h18"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Freelancer Marketplace</h3>
+        <p>A three-role freelancer marketplace where clients post projects and hire, freelancers build profiles and submit proposals, and admins keep the whole platform running.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Redux Toolkit</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-maketplace.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Maketplace" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern ai-realtime">
+      <div class="card-media" style="background: linear-gradient(160deg,#131e24,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#61a8d9" stroke-width="1.4">
+            <circle cx="8" cy="9" r="2.6"/>
+            <circle cx="17" cy="7" r="2"/>
+            <circle cx="16" cy="17" r="2.4"/>
+            <path d="M9.8 10.6 15 15.6M10.2 8l4.9-1"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Social Network</h3>
+        <p>A social platform with user profiles, posts, likes and comments, and a follow system — the core interaction loop of a social app, built from scratch.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">JWT Auth</span>
+        </div>
+        <div class="card-links">
+          <a href="https://social-network-frontend-5eu0.onrender.com/" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/Social-Network" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="mern">
+      <div class="card-media" style="background: linear-gradient(160deg,#241318,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d97e8d" stroke-width="1.4">
+            <path d="M9 18V6l10-2v12"/>
+            <circle cx="6.5" cy="18" r="2.5"/>
+            <circle cx="16.5" cy="16" r="2.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>DF Music Player</h3>
+        <p>A browser-based music player with playlists, play/pause/seek controls, and track search — built on the HTML5 Audio API with a React interface on top.</p>
+        <div class="tech-row">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-musicplayer.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/MusicPlayer" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="frontend">
+      <div class="card-media" style="background: linear-gradient(160deg,#241a13,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="1.4">
+            <rect x="4" y="4" width="16" height="16" rx="2"/>
+            <path d="M8 9h8M8 13h8M8 17h5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>Personal Portfolio</h3>
+        <p>This site — a hand-crafted single-page portfolio engineered with Liquid Glass aesthetics, infinite marquee tracks, and responsive ambient gradients. No build step.</p>
+        <div class="tech-row">
+          <span class="tech-pill">HTML5</span>
+          <span class="tech-pill">CSS3</span>
+          <span class="tech-pill">JavaScript</span>
+        </div>
+        <div class="card-links">
+          <a href="https://df-portfolio.onrender.com" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/DF-Portfolio" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="frontend">
+      <div class="card-media" style="background: linear-gradient(160deg,#132419,#141d18);">
+        <div class="browser-chrome"><span></span><span></span><span></span></div>
+        <div class="glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6fae90" stroke-width="1.4">
+            <rect x="4" y="4" width="16" height="16" rx="3"/>
+            <path d="M8 12.5l2.3 2.3L16 9.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3>To-Do List App</h3>
+        <p>A task manager with add, edit, complete, and delete flows, persisted with the browser's localStorage so your list survives a refresh.</p>
+        <div class="tech-row">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">localStorage</span>
+        </div>
+        <div class="card-links">
+          <a href="https://danishfarooq737.github.io/todolist/" target="_blank" rel="noopener" class="project-link">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://github.com/danishfarooq737/todolist" target="_blank" rel="noopener" class="project-link link-github">GitHub code
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.6.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
