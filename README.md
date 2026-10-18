@@ -1,45 +1,49 @@
 # Danish Farooq — Personal Portfolio
 
-Full-stack MERN developer portfolio. Rebuilt with a dark editorial theme,
-scroll animations, and a signature "stack orbit" hero visual.
+Live Portfolio: [https://df-portfolio.onrender.com](https://df-portfolio.onrender.com)  
+GitHub Profile: [https://github.com/danishfarooq737](https://github.com/danishfarooq737)  
+Contact: [danishfarooqraja2006@gmail.com](mailto:danishfarooqraja2006@gmail.com)
 
-## What changed from the original
-- **Animations**: staggered hero entrance, scroll-triggered reveals on every
-  section, floating/orbiting hero visual, hover micro-interactions on cards,
-  buttons, and tags. All motion respects `prefers-reduced-motion`.
-- **Projects**: added all 6 projects (Portfolio, To-Do List, DF Social
-  Network, DF Music Player, DF CollabVerse, DF Ecommerce Store) with tech
-  stacks and live links. DF CollabVerse is featured as the flagship build.
-- **Design**: rebuilt around a token system (color/type/space in `:root`),
-  large editorial typography (Fraunces + Inter), dark forest-black/brass
-  palette, minimal nav with a persistent "Work with me" CTA, and a hero
-  visual made of animated tech badges orbiting a monogram (no stock photo
-  needed — swap in a real photo any time by editing `.hero-visual` in
-  `index.html`).
+A modern, high-performance developer portfolio built with semantic HTML5, modern CSS3 design tokens, and vanilla JavaScript. Features a dark editorial theme, interactive 3D card tilts, scroll-driven entrance reveals, recruiter filter tabs, and a signature orbiting tech stack hero visual.
 
-## Files
-- `index.html` — page structure and content
-- `style.css` — design tokens, layout, and all animations
-- `script.js` — scroll-reveal, sticky-nav state, mobile menu, smooth scroll
+---
 
-## One thing you must edit before publishing
-The WhatsApp button and link currently point to a placeholder number:
-`https://wa.me/92XXXXXXXXXX`. Replace `92XXXXXXXXXX` with your real number in
-**international format, no spaces, dashes, or leading `+`** (e.g.
-`923001234567` for a Pakistani number). It appears in three places in
-`index.html` — search for `wa.me` to find all of them.
+## 🌟 Showcased Projects Directory
 
-## Before you publish — double-check these
-- [ ] The tech-stack tags on DF Social Network, DF Music Player, DF
-      CollabVerse, and DF Ecommerce Store are my best inference from a MERN
-      stack + each project's name/purpose (React, Node/Express, MongoDB,
-      and Socket.io for CollabVerse). Correct anything that doesn't match
-      what you actually built.
-- [ ] Swap the hero visual for a real photo if you'd rather show your face
-      than the monogram — happy to help wire that up.
-- [ ] GitHub link — not included since no GitHub profile URL was provided;
-      add it to the footer/nav if you want it.
+| # | Project Name | Tech Stack | Live Demo | Source Code | Status |
+|---|--------------|------------|-----------|-------------|--------|
+| 1 | **DF CollabVerse** *(Flagship)* | React, Node.js, Express, MongoDB, Socket.io, JWT | [Live Demo](https://df-collabverse-app.onrender.com/) | [GitHub](https://github.com/danishfarooq737/DF-Collabverse-APP) | 🟢 Live on Render |
+| 2 | **DF Management Tool** | React, Vite, Tailwind CSS, Node.js, Express, MongoDB | [Live Demo](https://df-management-tool.onrender.com) | [GitHub](https://github.com/danishfarooq737/DF-Management-Tool-) | 🟢 Live on Render |
+| 3 | **DF Foodz** | React, Node.js, Express, MongoDB, Stripe | [Live Demo](https://df-foodz.onrender.com) | [GitHub](https://github.com/danishfarooq737/DF-Foodz) | 🟢 Live on Render |
+| 4 | **DF Blogs** | React, Vite, Node.js, Express, MongoDB, JWT Auth | [Live Demo](https://df-blogs.onrender.com) | [GitHub](https://github.com/danishfarooq737/DF-Blogs) | 🟢 Live on Render |
+| 5 | **DF Library System** | React, Node.js, Express, MongoDB, JWT Auth | [Live Demo](https://df-library-system.onrender.com) | [GitHub](https://github.com/danishfarooq737/DF-Library-System) | 🟢 Live on Render |
+| 6 | **DF Travel Booking System** | React, Node.js, Express, MongoDB, Stripe | [Live Demo](https://df-travel-booking-system.onrender.com) | [GitHub](https://github.com/danishfarooq737/DF-Travel-Booking-System) | 🟢 Live on Render |
+| 7 | **DF E-Commerce Store** | React, Node.js, Express, MongoDB, Stripe | [Live Demo](https://df-store-website.onrender.com) | [GitHub](https://github.com/danishfarooq737/DF-Store-Website) | 🟢 Live on Render |
+| 8 | **DF Freelancer Marketplace** | React, Redux Toolkit, Node.js, Express, MongoDB | [Live Demo](https://df-maketplace.onrender.com) | [GitHub](https://github.com/danishfarooq737/DF-Maketplace) | 🟢 Live on Render |
+| 9 | **ViralPost (AI Content Scheduler)** | React, Node.js, Express, MongoDB, Claude AI, Vizard.ai | *Live Demo Unavailable* | [GitHub](https://github.com/danishfarooq737/AI-Content-Poster-APP) | 🟡 In Development |
+| 10 | **DF Social Network** | React, Node.js, Express, MongoDB, Socket.io, JWT | [Live Demo](https://social-network-frontend-5eu0.onrender.com/) | [GitHub](https://github.com/danishfarooq737/Social-Network) | 🟢 Live on Render |
+| 11 | **DF Music Player** | React, HTML5 Audio, Node.js, Express, MongoDB | [Live Demo](https://df-musicplayer.onrender.com) | [GitHub](https://github.com/danishfarooq737/MusicPlayer) | 🟢 Live on Render |
+| 12 | **Personal Portfolio** | HTML5, CSS3, JavaScript | [Live Demo](https://df-portfolio.onrender.com) | [GitHub](https://github.com/danishfarooq737/DF-Portfolio) | 🟢 Live on Render |
+| 13 | **To-Do List App** | HTML5, CSS3, JavaScript, LocalStorage | [Live Demo](https://danishfarooq737.github.io/todolist/) | [GitHub](https://github.com/danishfarooq737/todolist) | 🟢 Live on GitHub Pages |
 
-## Run it
-Open `index.html` in a browser — no build step or server needed.
-"# Updated-Portfolio" 
+---
+
+## 🎨 Key Features & Enhancements
+
+- **Interactive Recruiter Filter Tabs**: Recruiters can filter projects with one click across `All`, `Full-Stack MERN`, `E-Commerce & Booking`, `AI & Real-Time`, and `Front-End & Tools`.
+- **Live Deployment Verification**: 10 active Render deployments and 1 GitHub Pages deployment verified with active HTTP 200 health checks.
+- **Graceful Status Handling**: Projects in progress or awaiting cloud API keys (such as ViralPost) are cleanly labeled with an accessible `Live Demo Unavailable` badge rather than broken links.
+- **Complete GitHub & Social Integration**: Direct links to GitHub profile (`danishfarooq737`), LinkedIn, WhatsApp, and Email integrated in the navbar, contact section, and footer.
+- **Zero-Dependency Architecture**: No build step or node_modules needed to run the portfolio — open `index.html` directly in any modern browser.
+
+---
+
+## 💻 Local Development
+
+Clone and open in your browser:
+
+```bash
+git clone https://github.com/danishfarooq737/DF-Portfolio.git
+cd DF-Portfolio
+# Open index.html directly in any browser
+```

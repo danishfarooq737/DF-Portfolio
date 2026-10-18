@@ -205,3 +205,46 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     });
   });
 }
+
+// Project category filter tabs
+const filterButtons = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+const featuredProject = document.querySelector('.featured-project');
+
+if (filterButtons.length) {
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+
+      const filter = btn.dataset.filter;
+
+      // Filter featured project
+      if (featuredProject) {
+        const featCat = (featuredProject.dataset.category || '').split(/\s+/);
+        if (filter === 'all' || featCat.includes(filter)) {
+          featuredProject.classList.remove('is-hidden');
+        } else {
+          featuredProject.classList.add('is-hidden');
+        }
+      }
+
+      // Filter grid cards
+      projectCards.forEach(card => {
+        const cat = (card.dataset.category || '').split(/\s+/);
+        if (filter === 'all' || cat.includes(filter)) {
+          card.classList.remove('is-hidden');
+          // Trigger reveal visibility if needed
+          card.classList.add('is-visible');
+        } else {
+          card.classList.add('is-hidden');
+        }
+      });
+    });
+  });
+}
+

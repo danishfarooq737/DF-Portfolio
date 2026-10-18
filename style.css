@@ -595,6 +595,56 @@ img { max-width: 100%; display: block; }
 .project-link.link-github svg { transition: transform 0.25s var(--ease); }
 .project-link.link-github:hover svg { transform: scale(1.12); }
 
+/* Graceful status badge for projects pending deployment */
+.project-link.link-unavailable {
+  color: var(--faint);
+  border-bottom: 1px dashed var(--border-strong);
+  cursor: default;
+}
+.project-link.link-unavailable:hover {
+  color: var(--faint);
+  border-color: var(--border-strong);
+  gap: 8px;
+}
+.project-link.link-unavailable:hover svg {
+  transform: none;
+}
+
+/* Recruiter filter buttons */
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: var(--sp-sm) 0 var(--sp-md);
+}
+.filter-btn {
+  background: var(--surface);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-family: var(--body);
+  font-size: var(--fs-caption);
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s, background 0.2s, transform 0.2s;
+}
+.filter-btn:hover {
+  color: var(--ink);
+  border-color: var(--border-strong);
+  background: var(--surface-2);
+  transform: translateY(-1px);
+}
+.filter-btn.active {
+  background: var(--accent-dim);
+  color: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.project-card.is-hidden, .featured-project.is-hidden {
+  display: none !important;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
